@@ -1,0 +1,30 @@
+{
+  "name": "spotify-to-mp3",
+  "version": "1.0.0",
+  "author": "Sahibjot Saggu (https://sahibjot.ca)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "start": "tsc --project tsconfig.json && node dist/index.js",
+    "build": "tsc --project tsconfig.json"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sahibjotsaggu/spotify-to-mp3.git"
+  },
+  "homepage": "https://github.com/sahibjotsaggu/spotify-to-mp3#readme",
+  "packageManager": "yarn@4.9.2",
+  "dependencies": {
+    "@yemreak/yt-dlp": "^1.1.5",
+    "csv-parser": "^3.2.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
